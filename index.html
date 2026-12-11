@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>My Tasks</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+
+    <meta name="theme-color" content="#f2f2f7">
+</head>
+
+<body>
+    <main class="container">
+
+        <h1>My Tasks</h1>
+
+        <p id="progress">0 of 0 tasks completed</p>
+
+        <form id="taskForm">
+            <input type="text" id="taskInput" placeholder="Enter a new task..." autocomplete="off" required>
+            <button type="submit">+</button>
+        </form>
+
+        <ul id="taskList"></ul>
+
+        <button id="clearCompleted">
+            Clear completed tasks
+        </button>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
